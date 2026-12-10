@@ -3,7 +3,6 @@ import Hero from "@/components/Hero";
 import FeaturedWorks from "@/components/FeaturedWorks";
 import SocialProof from "@/components/SocialProof";
 import Services from "@/components/Services";
-import HowItWorks from "@/components/HowItWorks";
 import FAQs from "@/components/FAQs";
 import Footer from "@/components/Footer";
 
@@ -24,9 +23,6 @@ export default function Home() {
 
       {/* 5. Core Architectural Services (Featured Electric Violet Card) */}
       <Services />
-
-      {/* 6. 5-Step Engineering Lifecycle */}
-      <HowItWorks />
 
       {/* 7. Interactive Accordion FAQs */}
       <FAQs />

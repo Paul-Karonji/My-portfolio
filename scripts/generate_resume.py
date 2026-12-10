@@ -119,12 +119,13 @@ story.append(Paragraph("+254 729 089 168 \u2022 linkedin.com/in/paul-karonji \u2
 # ── Professional Summary ────────────────────────────────────────────────────
 story += section("PROFESSIONAL SUMMARY")
 story.append(Paragraph(md(
-    "Full-stack engineer shipping production systems with live users: a hospital management "
-    "platform running in 3 hospitals, SaaS products processing real card payments, and an "
-    "offline-first POS suite with KRA eTIMS fiscalization. Final-year BSc Software Development "
+    "Full-Stack Developer at Cres Dynamics, building business systems for growing companies. "
+    "Previously Lead Engineer at WIK Technologies, shipping production systems with live users: a hospital "
+    "management platform deployed in 3 hospitals, SaaS products processing real card payments, and "
+    "an offline-first POS suite with KRA eTIMS fiscalization. Final-year BSc Software Development "
     "student (KCA University, expected July 2027) with 3+ years building across Kenya's payment "
     "rails (M-Pesa Daraja, Paystack), offline-first architecture, real-time systems, and AI agent "
-    "tooling (MCP). Works fully remote and async \u2014 all client and team engagements to date."),
+    "tooling (MCP). Experienced working fully remote and async."),
     body_style))
 
 # ── Technical Skills ────────────────────────────────────────────────────────
@@ -159,12 +160,23 @@ for label, values in skills:
 # ── Professional Experience ─────────────────────────────────────────────────
 story += section("PROFESSIONAL EXPERIENCE")
 
+story += exp_entry(
+    "Full-Stack Developer \u2014 Cres Dynamics",
+    "Nairobi, Kenya (Remote) | Dec 2026 \u2013 Present",
+    items=[
+        "Design, build, test, deploy, and maintain software, websites, and business systems for "
+        "Cres Dynamics and its clients \u2014 a Nairobi software engineering company building AI "
+        "systems, business operating systems, and custom platforms for growing companies.",
+        "Run daily security and system checks on production systems and follow the company's "
+        "engineering, security, and documentation procedures, including daily written progress reports.",
+    ])
+
 _wik_intro = Paragraph(md(
-    "Build and lead a software company whose products serve live users today: a hospital "
-    "management platform running in 3 hospitals and a production POS family (cloud SaaS + "
+    "Led engineering at a software company whose products served live users: a hospital "
+    "management platform deployed in 3 hospitals and a production POS family (cloud SaaS + "
     "offline desktop) \u2014 working with a small engineering team."), body_style)
 story += [KeepTogether(entry("Lead Engineer \u2014 WIK Technologies",
-                             "Nairobi, Kenya | Oct 2025 \u2013 Present") + [_wik_intro])]
+                             "Nairobi, Kenya | Oct 2025 \u2013 Nov 2026") + [_wik_intro])]
 story += bullets([
     "Built WIK POS Cloud (pos.wiktechnologies.com), a multi-tenant SaaS POS (NestJS 11, React 19, "
     "Prisma/PostgreSQL, Redis): multi-till M-Pesa Daraja STK Push routing across Buy Goods tills "
@@ -182,7 +194,7 @@ story += bullets([
     "hospitals via white-labeled per-client instances: 200+ REST endpoints, 56 migrations, "
     "Observer-pattern automated billing, real-time triage queues, and FEFO pharmacy registers; "
     "live demo at hmisdemo.wiktechnologies.com.",
-    "Architected and operate a self-hosted multi-agent AI operations platform (Hermes Agent): "
+    "Architected and operated a self-hosted multi-agent AI operations platform (Hermes Agent): "
     "9 specialist agent profiles routed through an orchestrator across Telegram, WhatsApp, and a "
     "web dashboard \u2014 3 automated cron pipelines (email signal monitoring, merchant lead "
     "generation) with 1,600+ executions, multi-provider LLM routing with hot-swappable failover, "
@@ -201,13 +213,13 @@ story += exp_entry(
     ])
 
 story += exp_entry(
-    "Freelance Software Developer", "Nairobi, Kenya (Remote) | 2023 \u2013 Present",
+    "Freelance Software Developer", "Nairobi, Kenya (Remote) | 2023 \u2013 Dec 2026",
     items=[
         "Delivered 10+ end-to-end products for clients \u2014 including K-Track (tutor-agency SaaS, "
         "below), a flower-shop commerce system with M-Pesa STK Push integration, tenant Wi-Fi billing "
         "(Hotbill), a school ERP (Wikscholar), and a logistics/waybill system (Logit) \u2014 owning "
         "requirements, architecture, deployment, and maintenance.",
-        "Ongoing maintenance relationships with several clients; zero missed deadlines across engagements.",
+        "Zero missed deadlines across engagements.",
     ])
 
 # ── Selected Projects ───────────────────────────────────────────────────────

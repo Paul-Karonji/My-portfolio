@@ -35,27 +35,27 @@ export default function Footer() {
           {/* Minimal Status Tag */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface/80 text-[12px] font-medium text-accentViolet border border-accentViolet/20 relative z-10">
             <span className="w-2 h-2 rounded-full bg-accentGreen" />
-            <span>Open for Enterprise Collaboration</span>
+            <span>Full-Stack Developer @ Cres Dynamics</span>
           </div>
 
           {/* Display Headline */}
           <div className="max-w-2xl space-y-3 relative z-10">
             <h2 className="text-[34px] sm:text-[46px] lg:text-[54px] font-medium leading-[1.1] tracking-[-0.03em]">
-              Ready to architect and scale your next system?
+              Let’s talk engineering
             </h2>
             <p className="text-[15px] sm:text-[18px] text-primaryText/75">
-              Book a call or email me with your requirements, and I’ll take care of the rest.
+              Payments, offline-first systems, AI agent tooling — email me or connect on LinkedIn.
             </p>
           </div>
 
           {/* Action Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 relative z-10 pt-2">
             <a
-              href={`mailto:${profile.email}?subject=Architecture%20Call%20Request%20-%20Paul%20Karonji`}
+              href={`mailto:${profile.email}?subject=Hello%20Paul`}
               className="inline-flex items-center gap-2 px-8 py-4 rounded-btn bg-accentViolet text-white text-[15px] font-medium hover:bg-accentViolet/90 transition-all shadow-luzia-btn hover:scale-[1.03] active:scale-[0.98]"
             >
               <Mail className="w-4 h-4 text-white" />
-              <span>Schedule Architecture Call</span>
+              <span>Email Me</span>
             </a>
 
             <a
@@ -161,13 +161,13 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wiktechnologies.co.ke"
+                  href="https://cresdynamics.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-mutedText hover:text-primaryText transition-colors"
                 >
                   <Globe className="w-4 h-4 text-accentViolet" />
-                  <span>WIK Technologies</span>
+                  <span>Cres Dynamics</span>
                   <ArrowUpRight className="w-3 h-3 opacity-60" />
                 </a>
               </li>
@@ -199,7 +199,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="text-[13px] text-mutedText pt-2">
-                Based in Nairobi, Kenya (UTC+3) · Available for remote & hybrid worldwide.
+                Based in Nairobi, Kenya (UTC+3) · Full-Stack Developer at Cres Dynamics.
               </li>
             </ul>
           </div>

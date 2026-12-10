@@ -119,7 +119,7 @@ export default function Hero() {
               transition={{ duration: 0.65, delay: 0.16, ease: [0.21, 0.47, 0.32, 0.98] }}
               className="text-[15px] sm:text-[17px] text-mutedText leading-relaxed max-w-2xl"
             >
-              Full-stack engineer shipping production systems with live users: a hospital platform running in 3 hospitals, SaaS products processing real card payments, and an offline-first POS suite with KRA eTIMS fiscalization. 3+ years across Kenya&apos;s payment rails, offline-first architecture, real-time systems, and MCP AI tooling.
+              Full-stack engineer shipping production systems with live users: a hospital platform running in 3 hospitals, SaaS products processing real card payments, and an offline-first POS suite with KRA eTIMS fiscalization. Now a Full-Stack Developer at Cres Dynamics, with 3+ years across Kenya&apos;s payment rails, offline-first architecture, real-time systems, and MCP AI tooling.
             </motion.p>
 
             {/* Action Buttons */}

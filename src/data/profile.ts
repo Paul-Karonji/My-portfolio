@@ -22,9 +22,9 @@ export const profile: ProfileData = {
   name: "Paul Karonji Waithaka",
   role: "Full-Stack Software Engineer",
   tagline: "Shipping production systems across payment rails, offline-first platforms, real-time backends, and AI agent tooling.",
-  bio: "Full-stack engineer shipping production systems with live users: a hospital management platform running in 3 hospitals, SaaS products processing real card payments, and an offline-first POS suite with KRA eTIMS fiscalization. Lead Engineer at WIK Technologies, with 3+ years building across Kenya's payment rails (M-Pesa Daraja, Paystack), offline-first architecture, real-time systems, MCP AI agent tooling, and a self-hosted 9-profile AI agent fleet. I work fully remote and async.",
+  bio: "Full-stack engineer shipping production systems with live users: a hospital management platform running in 3 hospitals, SaaS products processing real card payments, and an offline-first POS suite with KRA eTIMS fiscalization. Now a Full-Stack Developer at Cres Dynamics, building intelligent business systems for growing companies; previously Lead Engineer at WIK Technologies. 3+ years across Kenya's payment rails (M-Pesa Daraja, Paystack), offline-first architecture, real-time systems, MCP AI agent tooling, and a self-hosted 9-profile AI agent fleet.",
   location: "Nairobi, Kenya (Remote-ready, EAT/UTC+3)",
-  statusBadge: "Open to Senior / Lead Remote Roles",
+  statusBadge: "Full-Stack Developer @ Cres Dynamics",
   email: "karonjipaul.w@gmail.com",
   phone: "+254 729 089 168",
   github: "https://github.com/Paul-Karonji",
@@ -44,7 +44,7 @@ export const profile: ProfileData = {
     },
     {
       value: "3",
-      label: "Hospitals Live on WIK HMS",
+      label: "Hospitals Deployed on WIK HMS",
       subtext: "200+ endpoints, FEFO pharmacy, triage queues",
     },
     {

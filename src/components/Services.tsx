@@ -34,7 +34,7 @@ export default function Services() {
         className="max-w-3xl mb-16"
       >
         <span className="text-[12px] font-semibold tracking-wider text-mutedText uppercase mb-2 block">
-          Architectural Capabilities
+          What I Build
         </span>
         <h2 className="text-[32px] sm:text-[40px] font-medium text-primaryText tracking-[-0.025em] leading-[1.18]">
           Engineering solutions that scale effortlessly, handle offline realities, and automate critical operations
@@ -139,14 +139,14 @@ export default function Services() {
                 </div>
 
                 <a
-                  href="#contact"
+                  href="#work"
                   className={`inline-flex items-center gap-2 text-[14px] font-medium transition-colors ${
                     isFeatured
                       ? "text-accentViolet hover:text-accentViolet/75"
                       : "text-primaryText hover:text-darkCard"
                   }`}
                 >
-                  <span>Inquire About Architecture</span>
+                  <span>See Related Work</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </a>
               </div>

@@ -46,7 +46,7 @@ draw = ImageDraw.Draw(img)
 
 # ── Availability pill ────────────────────────────────────────────────────────
 pill_font = font(FONT_SEMI, 20)
-pill_text = "OPEN TO SENIOR / LEAD REMOTE ROLES"
+pill_text = "FULL-STACK DEVELOPER @ CRES DYNAMICS"
 tw = draw.textlength(pill_text, font=pill_font)
 px, py = 72, 76
 draw.rounded_rectangle(

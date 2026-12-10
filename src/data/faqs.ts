@@ -5,12 +5,12 @@
 
 export const faqs: FAQItem[] = [
   {
-    question: "What is your availability for full-time engineering roles vs. consulting?",
-    answer: "I am actively open to both Senior/Lead Full-Stack & Systems Architect full-time roles (global remote or hybrid in Nairobi) as well as selective high-impact architectural consulting engagements. For consulting, I take on a limited number of clients per quarter to ensure dedicated, high-velocity execution."
+    question: "Where are you working now?",
+    answer: "I am a Full-Stack Developer at Cres Dynamics, a Nairobi software engineering company building AI systems, business operating systems, and custom platforms for growing companies. Before that I was Lead Engineer at WIK Technologies, where I built the WIK POS family and WIK HMS. I am not taking on freelance or consulting work."
   },
   {
-    question: "What is your typical project delivery timeline?",
-    answer: "A focused MVP or specialized integration (e.g. KRA eTIMS worker, M-Pesa Daraja payment pipeline, or an MCP server) is typically designed, built, tested, and deployed in 1 to 3 weeks. Comprehensive enterprise cloud platforms (such as multi-tenant ERPs, offline-first mobile suites, or IoT telematics backends) typically range from 4 to 8 weeks."
+    question: "How fast have you shipped production systems?",
+    answer: "Focused integrations such as a KRA eTIMS worker, an M-Pesa Daraja payment pipeline, or an MCP server have typically gone from design to production in 1 to 3 weeks. Larger platforms such as multi-tenant SaaS, offline-first suites, and hospital systems have taken 4 to 8 weeks to a first production release."
   },
   {
     question: "How do you handle offline-first data synchronization?",
@@ -25,7 +25,7 @@ export const faqs: FAQItem[] = [
     answer: "On the backend: Go (high-concurrency goroutines, channels, WebSockets), NestJS 11, Node.js, Laravel 12, PostgreSQL, and MySQL. On the frontend and mobile: Next.js 15/16, React 19, React Native (Expo 57), and Electron. In security & AI: Model Context Protocol (MCP) servers, zero-knowledge Web Crypto (PBKDF2/AES-GCM-256), and Dockerized microservices."
   },
   {
-    question: "How do we get started on working together?",
-    answer: "You can click 'Schedule an Architecture Call' to set up a quick 20-minute discovery discussion, or email me directly at karonjipaul.w@gmail.com with your project requirements or role specifications. I usually respond within 24 hours."
+    question: "How can I reach you?",
+    answer: "Email me at karonjipaul.w@gmail.com or connect on LinkedIn. I am happy to talk engineering, Kenya's payment rails, or AI agent tooling, and I usually reply within 24 hours."
   }
 ];

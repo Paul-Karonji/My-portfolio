@@ -47,13 +47,7 @@ export default function Navbar() {
             href="#services"
             className="px-3.5 py-1 text-[14px] text-primaryText/80 hover:text-primaryText font-medium transition-colors rounded-full hover:bg-canvas"
           >
-            Services
-          </Link>
-          <Link
-            href="#process"
-            className="px-3.5 py-1 text-[14px] text-primaryText/80 hover:text-primaryText font-medium transition-colors rounded-full hover:bg-canvas"
-          >
-            Process
+            Expertise
           </Link>
           <Link
             href="#faqs"
@@ -115,14 +109,7 @@ export default function Navbar() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="text-[16px] font-medium text-primaryText py-1"
               >
-                Services & Architecture
-              </Link>
-              <Link
-                href="#process"
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[16px] font-medium text-primaryText py-1"
-              >
-                Engineering Process
+                Expertise
               </Link>
               <Link
                 href="#faqs"
