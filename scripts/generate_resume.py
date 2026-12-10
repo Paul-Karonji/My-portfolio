@@ -213,13 +213,13 @@ story += exp_entry(
     ])
 
 story += exp_entry(
-    "Freelance Software Developer", "Nairobi, Kenya (Remote) | 2023 \u2013 Dec 2026",
+    "Freelance Software Developer", "Nairobi, Kenya (Remote) | 2023 \u2013 Present",
     items=[
         "Delivered 10+ end-to-end products for clients \u2014 including K-Track (tutor-agency SaaS, "
         "below), a flower-shop commerce system with M-Pesa STK Push integration, tenant Wi-Fi billing "
         "(Hotbill), a school ERP (Wikscholar), and a logistics/waybill system (Logit) \u2014 owning "
         "requirements, architecture, deployment, and maintenance.",
-        "Zero missed deadlines across engagements.",
+        "Ongoing maintenance relationships with several clients; zero missed deadlines across engagements.",
     ])
 
 # ── Selected Projects ───────────────────────────────────────────────────────
