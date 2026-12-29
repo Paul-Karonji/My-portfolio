@@ -35,7 +35,7 @@ export default function Footer() {
           {/* Minimal Status Tag */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface/80 text-[12px] font-medium text-accentViolet border border-accentViolet/20 relative z-10">
             <span className="w-2 h-2 rounded-full bg-accentGreen" />
-            <span>Full-Stack Developer @ Cres Dynamics</span>
+            <span>{profile.statusBadge}</span>
           </div>
 
           {/* Display Headline */}
@@ -161,13 +161,13 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://cresdynamics.com"
+                  href="https://wiktechnologies.co.ke"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-mutedText hover:text-primaryText transition-colors"
                 >
                   <Globe className="w-4 h-4 text-accentViolet" />
-                  <span>Cres Dynamics</span>
+                  <span>WIK Technologies</span>
                   <ArrowUpRight className="w-3 h-3 opacity-60" />
                 </a>
               </li>
@@ -199,7 +199,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="text-[13px] text-mutedText pt-2">
-                Based in Nairobi, Kenya (UTC+3) · Full-Stack Developer at Cres Dynamics.
+                Based in Nairobi, Kenya (UTC+3) · Remote-ready.
               </li>
             </ul>
           </div>

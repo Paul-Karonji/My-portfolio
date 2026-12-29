@@ -5,8 +5,8 @@
 
 export const faqs: FAQItem[] = [
   {
-    question: "Where are you working now?",
-    answer: "I am a Full-Stack Developer at Cres Dynamics, a Nairobi software engineering company building AI systems, business operating systems, and custom platforms for growing companies. Before that I was Lead Engineer at WIK Technologies, where I built the WIK POS family and WIK HMS."
+    question: "What is your work background?",
+    answer: "I was Lead Engineer at WIK Technologies until November 2026, where I built the WIK POS family and WIK HMS. I have also worked as a freelance software developer since 2023, delivering 10+ end-to-end products for clients, and that work is ongoing."
   },
   {
     question: "How fast have you shipped production systems?",

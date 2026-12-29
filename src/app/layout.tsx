@@ -26,7 +26,6 @@ export const metadata: Metadata = {
     "React 19",
     "Next.js",
     "MCP",
-    "Cres Dynamics",
     "WIK Technologies",
     "Nairobi Kenya"
   ],

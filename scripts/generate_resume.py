@@ -119,8 +119,8 @@ story.append(Paragraph("+254 729 089 168 \u2022 linkedin.com/in/paul-karonji \u2
 # ── Professional Summary ────────────────────────────────────────────────────
 story += section("PROFESSIONAL SUMMARY")
 story.append(Paragraph(md(
-    "Full-Stack Developer at Cres Dynamics, building business systems for growing companies. "
-    "Previously Lead Engineer at WIK Technologies, shipping production systems with live users: a hospital "
+    "Full-stack engineer, previously Lead Engineer at WIK Technologies, shipping production systems "
+    "with live users: a hospital "
     "management platform deployed in 3 hospitals, SaaS products processing real card payments, and "
     "an offline-first POS suite with KRA eTIMS fiscalization. Final-year BSc Software Development "
     "student (KCA University, expected July 2027) with 3+ years building across Kenya's payment "
@@ -159,17 +159,6 @@ for label, values in skills:
 
 # ── Professional Experience ─────────────────────────────────────────────────
 story += section("PROFESSIONAL EXPERIENCE")
-
-story += exp_entry(
-    "Full-Stack Developer \u2014 Cres Dynamics",
-    "Nairobi, Kenya (Remote) | Dec 2026 \u2013 Present",
-    items=[
-        "Design, build, test, deploy, and maintain software, websites, and business systems for "
-        "Cres Dynamics and its clients \u2014 a Nairobi software engineering company building AI "
-        "systems, business operating systems, and custom platforms for growing companies.",
-        "Run daily security and system checks on production systems and follow the company's "
-        "engineering, security, and documentation procedures, including daily written progress reports.",
-    ])
 
 _wik_intro = Paragraph(md(
     "Led engineering at a software company whose products served live users: a hospital "
